@@ -12,6 +12,10 @@
 
 Anurag Bajpai, Jaemin Wang, Barak Ratzker, Bilgehan Murat Şeșen, Florian Kark, Dierk Raabe. "Attention-enhanced variational learning for physically informed discovery of exceptionally hard multicomponent bulk metallic glasses". *Nature Communications* 17, 4266 (2026). DOI: [10.1038/s41467-026-73008-0](https://doi.org/10.1038/s41467-026-73008-0). Europe PMC: [PMC13168334](https://europepmc.org/article/PMC/PMC13168334).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 The values are in the supplementary spreadsheet `41467_2026_73008_MOESM4_ESM.xlsx`, sheet *Supplementary Figure 9c*: one column, `PIT value`, 135 numbers between 0.021 and 0.983, printed with up to 5 decimals. The paper says (Results, "VIBANN model performance"): "Supplementary Fig. 9c provides the probability integral transform (PIT) distribution, which is broadly distributed over the unit interval without strong pile-up at 0 or 1, consistent with uncertainty estimates that are neither systematically under-dispersed nor dominated by extreme overconfidence." The same paragraph says: "The calibration analysis in Supplementary Fig. 9 evaluates whether the Monte Carlo dropout uncertainty is statistically consistent with the observed prediction errors." The test set has 135 alloys (Methods, "Train-test splitting and sample weighting": "corresponding to 538 and 135 alloys, respectively").
@@ -158,7 +162,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This work was primarily supported by the research fellowship provided to A.B. by the Alexander von Humboldt Foundation (hosted by D.R.). B.R. is also grateful for the financial support of the Alexander von Humboldt Foundation fellowship (hosted by D.R.). D.R. is grateful for financial support from the European Union through the ERC Advanced grant ROC (Grant Agreement No. 101054368)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
